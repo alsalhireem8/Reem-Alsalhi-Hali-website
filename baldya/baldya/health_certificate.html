@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>طلب شهادة صحية - بلدية حلي</title>
+  <style>
+    body {
+      font-family: Tahoma, sans-serif;
+      background-color: #f1f8e9;
+      margin: 0;
+      color: #2e7d32;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 30px 15px;
+    }
+    main {
+      background-color: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 12px #a5d6a7;
+      max-width: 500px;
+      width: 100%;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 28px;
+      color: #2e7d32;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 12px 15px;
+      margin-bottom: 20px;
+      border: 2px solid #a5d6a7;
+      border-radius: 8px;
+      font-size: 16px;
+      color: #2e7d32;
+      box-sizing: border-box;
+      transition: border-color 0.3s;
+    }
+    form input:focus, form textarea:focus {
+      border-color: #43a047;
+      outline: none;
+      background-color: #e8f5e9;
+    }
+    form textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+    button {
+      background-color: #43a047;
+      color: white;
+      border: none;
+      padding: 14px 0;
+      font-size: 18px;
+      border-radius: 10px;
+      width: 100%;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #2e7d32;
+    }
+    a.back {
+      display: inline-block;
+      margin-top: 20px;
+      color: #2e7d32;
+      font-weight: bold;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    a.back:hover {
+      color: #43a047;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>طلب شهادة صحية</h2>
+    <form onsubmit="alert('تم إرسال الطلب بنجاح'); return false;">
+      <input type="text" placeholder="الاسم الكامل" required />
+      <input type="text" placeholder="رقم الهوية" required />
+      <textarea placeholder="ملاحظات إضافية (اختياري)"></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+    <a href="services.html" class="back">⬅ العودة إلى الخدمات</a>
+  </main>
+</body>
+</html>

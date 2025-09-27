@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بلديتي الذكية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>بلديتي الذكية</h1>
+    <nav>
+      <a href="#">الرئيسية</a>
+      <a href="#report">تقديم بلاغ</a>
+      <a href="#projects">المشاريع</a>
+      <a href="#survey">استطلاع</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h2>مرحبا بك في بلديتك الذكية</h2>
+      <p>ساهِم في تطوير مدينتك بسهولة وسرعة</p>
+      <button onclick="document.getElementById('report').scrollIntoView()">قدّم بلاغاً الآن</button>
+    </section>
+
+    <section id="report">
+      <h3>تقديم بلاغ</h3>
+      <form id="reportForm">
+        <label>نوع البلاغ:</label>
+        <select required>
+          <option value="">اختر</option>
+          <option>إنارة</option>
+          <option>نظافة</option>
+          <option>حفر في الطريق</option>
+        </select>
+
+        <label>وصف المشكلة:</label>
+        <textarea required></textarea>
+
+        <label>إرفاق صورة:</label>
+        <input type="file" />
+
+        <label>الموقع:</label>
+        <input type="text" placeholder="أدخل الموقع أو الإحداثيات" required />
+
+        <button type="submit">إرسال</button>
+      </form>
+    </section>
+
+    <section id="projects">
+      <h3>مشاريع البلدية</h3>
+      <ul>
+        <li>مشروع تحسين الإنارة - 70% مكتمل</li>
+        <li>تشجير الحديقة العامة - 40% مكتمل</li>
+        <li>رصف شارع الملك فيصل - بدأ مؤخرًا</li>
+      </ul>
+    </section>
+
+    <section id="survey">
+      <h3>ما هو المشروع الأهم برأيك؟</h3>
+      <form>
+        <label><input type="radio" name="vote" /> تطوير المنتزهات</label><br/>
+        <label><input type="radio" name="vote" /> توسعة الطرق</label><br/>
+        <label><input type="radio" name="vote" /> تحسين الإنارة</label><br/>
+        <button type="submit">صوّت الآن</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 بلديتي الذكية - جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
